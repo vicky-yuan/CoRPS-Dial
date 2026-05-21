@@ -12,7 +12,7 @@ from constraint import sim_FLOW,ALWAYS_MANDATORY,CHEST_MANDATORY_IF_CHEST,sim_FL
 
 OLLAMA_URL = "http://localhost:11434/api/chat"
 MODEL_NAME = "glm4:9b"
-# OLLAMA_URL = "http://192.168.110.88:11434/api/chat"
+
 # MODEL_NAME = "glm-4.7-flash:latest"
 # MODEL_NAME = "glm-4.7-flash:q4_K_M"
 
