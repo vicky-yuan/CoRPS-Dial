@@ -4,7 +4,7 @@ import re
 import requests
 from constraint import sim_FLOW
 
-OLLAMA_URL = "http://192.168.110.88:11434/api/chat"
+OLLAMA_URL = "http://ip:11434/api/chat"
 MODEL_NAME = "qwen3:32b"
 
 def qwen_generate(prompt, temperature=0.2, max_tokens=1024):
