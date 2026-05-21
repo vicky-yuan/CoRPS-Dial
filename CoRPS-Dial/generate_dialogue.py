@@ -144,7 +144,7 @@ def generate_dialogues_from_extended_profiles(extended_profiles, num_per_profile
 
 if __name__ == "__main__":
 
-    with open("H:/liqiyuan/experiment/mdlm-master/audio-data/model/split/profiles500_11.json", "r", encoding="utf-8") as f:
+    with open("extended_profiles.json", "r", encoding="utf-8") as f:
         extended_profiles = json.load(f)
     print(len(extended_profiles))
     # extended_profiles=extended_profiles[47:48]
