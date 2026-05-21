@@ -86,10 +86,10 @@ def get_all_possible_symptoms(folder: str) -> List[str]:
     return big_list
 
 if __name__ == "__main__":
-    all_possible_symptoms = get_all_possible_symptoms("H:/liqiyuan/experiment/mdlm-master/audio-data/model/profiles")
+    all_possible_symptoms = get_all_possible_symptoms("profiles")
     # print(all_possible_symptoms)
 
-    with open("H:/liqiyuan/experiment/mdlm-master/audio-data/model/clusters.json", "r", encoding="utf-8") as f:
+    with open("clusters.json", "r", encoding="utf-8") as f:
         patient_profiles = json.load(f)
     print(len(patient_profiles))
     # 扩展患者画像
