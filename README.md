@@ -1,15 +1,15 @@
-# Decoupling Patient Personas and Clinical Workflows: A Dual-Agent Approach to Realistic Medical Dialogue Generation
+# Knowledge-Guided Pre-Consultation Dialogue Synthesis for Corpus Construction
 
-> A controllable dual-agent framework for pre-consultation medical dialogue synthesis that incorporates clinical process rules and patient personas.
+> A knowledge-guided, controllable framework for pre-consultation medical dialogue synthesis that incorporates clinical process rules and patient personas.
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 ## ✨ Contributions
 
-- We introduce CoRPS-Dial, a dual-agent framework for controllable pre-consultation medical dialogue synthesis under dialogue scarcity, which explicitly decouples patient heterogeneity modeling from guideline-informed clinical process control.
-- We design a structured generation and post-hoc quality control pipeline that ensures medical consistency, workflow completeness, and realistic patient heterogeneity.
-- A CHD case study shows that CoRPS-Dial generates synthetic dialogues that are better aligned with real-world pre-consultation dialogues in terms of structure, adherence to clinical workflow, and coherence. Downstream fine-tuning confirms its effectiveness in improving task performance.
+- We propose CoRPS-Dial, a knowledge-guided framework for controllable pre-consultation dialogue synthesis that decouples patient persona modeling from guideline-aligned clinical workflow modeling and incorporates post-hoc quality control with selective refinement to improve dialogue quality. 
+- We establish CoRPS-Corpus, a reusable, clinically grounded synthetic pre-consultation dialogue resource that supports scalable expansion of limited de-identified real-world clinical conversations while preserving patient heterogeneity and guideline-compliant consultation workflows. 
+- We systematically evaluate the proposed framework and the resulting dialogue corpus in terms of generation performance, dialogue quality, clinical consistency, real-data alignment, and downstream training utility, demonstrating the value of controllable synthetic dialogue construction for scaling clinical dialogue resources and supporting data-centric medical AI research. 
 
 ## 📁 Directory Structure
 
